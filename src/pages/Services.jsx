@@ -14,7 +14,7 @@ import {
   FaEnvelope, // 📧 Email button
   FaMapMarkerAlt, // 📍 Location
 } from "react-icons/fa";
-import "../styles/services.css";
+import "../styles/Services.css";
 import { useNavigate } from "react-router-dom";
 
 function Services() {
