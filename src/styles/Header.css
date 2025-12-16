@@ -1,0 +1,241 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 6%;
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    border-radius: 40px;
+    margin: 20px auto;
+    width: 85%;
+    position: sticky;
+    top: 15px;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Logo container */
+.logo-toggle {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo-icon {
+    font-size: 32px;
+    color: #ffe70e;
+    /* Yellow tone for healthcare */
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.logo h2 {
+    color: #ffd700;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Nav links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active-link {
+    color: #ffd700;
+}
+
+/* Navbar Button */
+.navbar .btn-primary {
+    background: #f1c70b;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: #0a1a2f;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.navbar .btn-primary:hover {
+    background: #e6c200;
+}
+
+/* Responsive for Mobile */
+/* Tablets (max 1024px) */
+@media (max-width: 1024px) {
+    .navbar {
+        width: 95%;
+        padding: 12px 4%;
+        display: flex;
+        justify-content: space-between; /* logo aur nav ke beech proper space */
+        align-items: center;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 8px; /* h2 aur icon ka gap kam kiya */
+    }
+
+    .logo h2 {
+        font-size: 18px;
+    }
+
+    .logo-icon {
+        font-size: 26px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        gap: 12px; /* links ke beech gap kam */
+        align-items: center;
+    }
+
+    .nav-links li {
+        list-style: none;
+    }
+
+    /* Book Now ko baaki links se door karna */
+    .nav-links li:last-child {
+        margin-left: 25px; /* Book Now button se gap */
+    }
+
+    .btn-primary {
+        padding: 6px 14px;
+        font-size: 14px;
+    }
+}
+
+
+/* Mobiles (max 768px) */
+@media (max-width: 768px) {
+    .navbar {
+        width: 100%;
+        padding: 12px 5%;
+        display: flex;
+        flex-direction: row; /* Mobile me sab vertical */
+        align-items: center;
+        gap: 15px;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 6px; /* Icon aur text ka gap aur kam */
+    }
+
+    .logo h2 {
+        font-size: 16px; /* Text chhota */
+    }
+
+    .logo-icon {
+        font-size: 24px; /* Icon thoda chhota */
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: row; /* Links vertical stack */
+        gap: 10px; /* Links ke beech thoda gap */
+        align-items: center;
+        width: 100%;
+    }
+
+    .nav-links li {
+        list-style: none;
+        text-align: center;
+        width: 100%;
+    }
+
+    /* Book Now alag highlight ho */
+    .nav-links li:last-child {
+        margin-left: 0; /* Mobile me left gap nahi */
+        margin-top: 10px; /* Neeche se gap */
+    }
+
+    .btn-primary {
+        padding: 8px 18px;
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 468px) { 
+    .navbar {
+        width: 100%;
+        padding: 8px 3%;
+        display: flex;
+        flex-direction: row; /* Navbar stack ho jaaye */
+        align-items: center;
+        gap: 5px;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .logo h2 {
+        font-size: 10px; /* Text aur chhota */
+    }
+
+    .logo-icon {
+        font-size: 18px; /* Icon aur chhota */
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: row; /* Links neeche stack ho */
+        gap: 8px;
+        align-items: center;
+        width: 100%;
+        font-size: 3px;
+    }
+
+    .nav-links li {
+        list-style: none;
+        text-align: center;
+        width: 100%;
+        
+    }
+ .nav-links a {
+        font-size: 10px; /* 👈 Links ka text size chhota */
+    }
+    /* Book Now bhi links ke andar hi */
+    .nav-links li:last-child {
+        margin-left: 0;
+        margin-top: 5px; /* sirf thoda gap */
+    }
+
+    .btn-primary {
+        padding: 4px 8px;
+        font-size: 8px;
+        border-radius: 15px; /* button chhota rounded */
+    }
+}

@@ -1,0 +1,285 @@
+.about-section {
+    background: #427e6f;
+    color: white;
+    padding: 60px 8%;
+}
+
+.about-container {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Left: Images Grid */
+.about-images {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 30px;
+    column-gap: 0;
+}
+
+.about-images img {
+    width: 85%;
+    object-fit: cover;
+    aspect-ratio: 4/3;
+    display: block;
+}
+
+/* Cross pattern rounding */
+.about-images img:first-child {
+    border-top-right-radius: 40px;
+    /* top-left image */
+    border-bottom-left-radius: 40px;
+}
+
+.about-images img:nth-child(2) {
+    border-top-left-radius: 40px;
+    /* top-right image */
+    border-bottom-right-radius: 40px;
+}
+
+.about-images img:nth-child(3) {
+    border-bottom-right-radius: 40px;
+    /* bottom-left image */
+    border-top-left-radius: 40px;
+}
+
+.about-images img:nth-child(4) {
+    border-bottom-left-radius: 40px;
+    /* bottom-right image */
+    border-top-right-radius: 40px;
+}
+
+
+/* Right: Content */
+.about-content {
+    flex: 1;
+    max-width: 500px;
+    /* 👈 right side ko chhota kar diya */
+}
+
+.about-tag {
+    font-size: 13px;
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+.about-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.about-text {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    background: #b2f7e8;
+    color: #0a1a2f;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #e6c200;
+}
+
+/* Vision Box with Right Image */
+.vision-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.vision-box {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    flex: 1;
+    min-width: 250px;
+}
+
+.vision-box h3 {
+    color: #e1e292;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.vision-box p {
+    font-size: 15px;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+
+.vision-image {
+    flex: 1;
+    text-align: center;
+    width: 220px;
+    /* 👈 fix width */
+    height: 180px;
+    /* 👈 fix height */
+    flex-shrink: 0;
+    /* shrink na ho */
+}
+
+.vision-image img {
+    max-width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    /* hamesha box ke andar fit kare */
+    height: 110%
+}
+
+/* ================== Responsive ================== */
+
+/* Tablets (max-width: 1024px) */
+@media (max-width: 1024px) {
+    .about-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .about-images {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    .about-images img {
+       width: 100%;        /* grid ke andar fit ho jaye */
+    max-width: 180px;   /* maximum size fix kare, chhoti ho jaye tablet me */
+    aspect-ratio: 4/3;
+   
+    }
+
+    .about-content {
+        max-width: 90%;
+    }
+
+    .vision-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .vision-box {
+        min-width: auto;
+        width: 100%;
+        max-width: 500px;
+        text-align: center;
+    }
+
+    .vision-image {
+        width: 300px;
+        height: 200px;
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+    .about-section {
+        padding: 40px 5%;
+    }
+
+    .about-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .about-images {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        justify-items: center;
+        /* ✅ images center ho jaayengi */
+    }
+
+    .about-images img {
+        width: 100%;
+        /* ✅ chhoti kar di 80% */
+        max-width: 160px;
+        /* ✅ aur control */
+        aspect-ratio: 4/3;
+        object-fit: cover;
+    }
+
+    .about-content {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .about-title {
+        font-size: 20px;
+    }
+
+    .about-text {
+        font-size: 14px;
+    }
+
+    .vision-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .vision-box {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .vision-image {
+        width: 90%;
+        max-width: 280px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .vision-image img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+}
+
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+    .about-section {
+        padding: 30px 4%;
+    }
+
+    .about-title {
+        font-size: 18px;
+    }
+
+    .about-text {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .btn-primary {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+
+    .vision-box h3 {
+        font-size: 15px;
+    }
+
+    .vision-box p {
+        font-size: 13px;
+    }
+}

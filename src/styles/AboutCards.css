@@ -1,0 +1,251 @@
+.about-cards-container {
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    margin-left: auto;  /* fixed margin-left hatao ya auto karo */
+    margin-right: auto; /* center align */
+}
+
+.about-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px 25px;
+    width: 320px;
+    max-width: 100%;   /* 👈 chhoti screen pe shrink hoga */
+    margin: 10px auto; /* 👈 har card ko center karega */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    border-radius: 20px 20px 0 0;
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.about-card-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.about-icon-wrapper {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.about-service-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+    position: relative;
+    z-index: 2;
+}
+
+.about-icon-border {
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    width: 76px;
+    height: 76px;
+    border: 2px dashed #ffb84d;
+    border-radius: 50%;
+    opacity: 0.4;
+    z-index: 1;
+}
+
+.about-card-text {
+    flex: 1;
+}
+
+.about-service-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffb84d;
+    margin-bottom: 12px;
+    line-height: 1.3;
+}
+
+.about-service-description {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Card specific colors */
+.about-card-1 .about-service-icon {
+    background: linear-gradient(135deg, #ffb84d, #ffb84d);
+}
+
+.about-card-1 .about-icon-border {
+    border-color: #ffb84d;
+}
+
+.about-card-1 .about-service-title {
+    color: #ffb84d;
+}
+
+.about-card-1::before {
+    background: linear-gradient(90deg, #059669, #047857);
+}
+
+.about-card-2 .about-service-icon {
+    background: linear-gradient(135deg, #ffb84d, #ffb84d);
+}
+
+.about-card-2 .about-icon-border {
+    border-color: #ffb84d;
+}
+
+.about-card-2 .about-service-title {
+    color: #ffb84d;
+}
+
+.about-card-2::before {
+    background: linear-gradient(90deg, #059669, #059669);
+}
+
+.about-card-3 .about-service-icon {
+    background: linear-gradient(135deg, #7c3aed, #6d28d9);
+}
+
+.about-card-3 .about-icon-border {
+    border-color: #7c3aed;
+}
+
+.about-card-3 .about-service-title {
+    color: #6d28d9;
+}
+
+.about-card-3::before {
+    background: linear-gradient(90deg, #059669, #059669);
+}
+
+
+/* Medium screens: 768px - 1024px */
+/* Medium screens: 768px - 1024px */
+/* Medium screens: 768px - 1024px */
+/* Medium screens: 768px - 1024px */
+@media (max-width: 1024px) {
+    .about-cards-container {
+        justify-content: flex-start; /* left align cards */
+        gap: 15px;                    /* thoda kam gap */
+        flex-wrap: wrap;               /* wrap if needed */
+        padding-left: 20px;
+    }
+
+    .about-card {
+        width: 28%;        /* aur chhoti width for 3 cards */
+        max-width: 28%;
+        min-width: 160px;  /* chhoti screens ke liye limit */
+    }
+}
+
+
+
+/* Small screens: 480px - 768px */
+@media (max-width: 768px) {
+    .about-cards-container {
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .about-card {
+        width: 300px; /* fit nicely */
+        max-width: 300px;
+    }
+
+    .about-card-content {
+        gap: 15px;
+    }
+
+    .about-service-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+
+    .about-icon-border {
+        width: 66px;
+        height: 66px;
+        top: -8px;
+        left: -8px;
+    }
+
+    .about-service-title {
+        font-size: 16px;
+    }
+
+    .about-service-description {
+        font-size: 13px;
+    }
+}
+
+/* Extra small screens: 480px and below */
+/* Extra small screens: 480px and below */
+@media (max-width: 480px) {
+    .about-cards-container {
+        gap: 10px;
+        justify-content: flex-start; /* 👈 cards ko left align */
+        
+    }
+
+    .about-card {
+        width: 90%;
+        max-width: 280px;
+        padding: 12px;
+        margin: 0; /* 👈 center alignment hata diya */
+    }
+
+    .about-card-content {
+        flex-direction: column;
+        align-items: flex-start; /* 👈 content bhi left align */
+        text-align: left;        /* text bhi left aligned */
+        gap: 8px;
+    }
+
+    .about-service-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .about-icon-border {
+        width: 50px;
+        height: 50px;
+        top: -4px;
+        left: -4px;
+    }
+
+    .about-service-title {
+        font-size: 14px;
+    }
+
+    .about-service-description {
+        font-size: 11px;
+    }
+}

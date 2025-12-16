@@ -1,0 +1,349 @@
+.appointment-section {
+    min-height: 100vh;
+    /* Gradient background */
+    background: rgba(255, 255, 255, 0.1);
+    /* translucent glass background */
+    color: #fff;
+    /* text white for contrast */
+    padding: 60px 20px;
+    font-family: 'Arial', sans-serif;
+    backdrop-filter: blur(15px) saturate(150%);
+    -webkit-backdrop-filter: blur(15px) saturate(150%);
+
+}
+
+.appointment-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Top Row: Header + Top Cards */
+.top-row {
+    display: flex;
+    gap: 0px;
+    flex-wrap: wrap;
+}
+
+/* Header */
+.appointment-header {
+    flex: 1 1 calc(25% - 20px);
+    /* pehle 33% tha */
+    max-width: calc(25% - 20px);
+    /* ab 25% kar diya */
+    padding: 20px 15px;
+    /* card jaisi spacing */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    /* card jaisa alignment */
+    background: transparent;
+    /* box bg nahi hoga */
+    border: none;
+    /* border nahi hoga */
+    box-shadow: none;
+    /* shadow nahi hoga */
+    height: 250px;
+    /* card ke barabar height */
+}
+
+
+.appointment-subtitle {
+    font-size: 14px;
+    color: #f9f9fa;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.appointment-title {
+    font-size: 30px;
+    font-weight: 700;
+    color: #ffb84d;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.appointment-description {
+    font-size: 16px;
+    color: #fafafa;
+    line-height: 1.6;
+    max-width: 300px;
+}
+
+/* Top Cards Right */
+.top-cards {
+    flex: 2;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Bottom Cards (Header ke neeche) */
+.bottom-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+/* Glass Effect for Top and Bottom Cards */
+
+
+/* Card Style */
+.service-card {
+    padding: 20px 15px;
+    text-align: left;
+    border-radius: 16px;
+
+    /* Transparent + blur effect */
+    background: rgba(255, 255, 255, 0.1);
+    /* thoda opaque rakho */
+    backdrop-filter: blur(15px) saturate(180%);
+    -webkit-backdrop-filter: blur(15px) saturate(180%);
+
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+    border-right: 5px solid rgba(255, 255, 255, 0.2);
+    border-bottom: 5px solid rgba(255, 255, 255, 0.2);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: 250px;
+}
+
+
+/* Hover Effect */
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Top Cards (sirf 3 card ek row me) */
+.top-cards .service-card {
+    flex: 1 1 calc(33.33% - 20px);
+    max-width: calc(33.33% - 20px);
+}
+
+/* Bottom Cards (sirf 4 card ek row me) */
+.bottom-cards .service-card {
+    flex: 1 1 calc(25% - 20px);
+    max-width: calc(25% - 20px);
+}
+
+
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Icon */
+.service-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    background-color: #ffb84d;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    margin: 0 0 15px 0;
+}
+
+/* Title & Description */
+.service-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #e1ec7e;
+    margin-bottom: 10px;
+}
+
+/* Description 3 lines max */
+.service-desc {
+    font-size: 14px;
+    color: #e0e0e0;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    /* Max 3 lines */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Button */
+.service-btn {
+    background: none;
+    /* background hata diya */
+    color: #f3f5f8;
+    /* normal text color */
+    border: none;
+    /* border nahi */
+    padding: 0;
+    /* padding nahi */
+    font-size: 14px;
+    /* thoda bada text */
+    font-weight: 600;
+    text-transform: none;
+    /* uppercase hata diya */
+    letter-spacing: normal;
+    cursor: pointer;
+    text-align: left;
+    /* left aligned */
+}
+
+.service-btn:hover {
+    color: #89e99e;
+    /* hover pe sirf color change */
+    transform: none;
+    /* scale effect hata diya */
+}
+
+/* CTA */
+.appointment-cta {
+    text-align: center;
+    padding: 40px;
+    background-color: #8b5cf6;
+    border-radius: 20px;
+    color: white;
+    margin-top: 50px;
+}
+
+.cta-btn {
+    background-color: white;
+    color: #8b5cf6;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive */
+/* Tablet Screens: 768px - 1024px */
+@media (max-width: 1024px) {
+    .top-row {
+        flex-direction: column; /* header + top cards vertically stack */
+        gap: 20px;
+    }
+
+    .appointment-header {
+        flex: 1 1 100%;
+        max-width: 100%;
+        text-align: center;
+        height: auto;
+        padding: 15px;
+    }
+
+    /* Top cards: chhoti width */
+    .top-cards {
+        flex: 1 1 100%;
+        justify-content: flex-start; /* left align */
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .top-cards .service-card {
+        flex: 1 1 calc(33% - 15px); /* chhoti width, 3 card ek row me */
+        max-width: calc(33% - 15px);
+        height: 260px; /* height thoda kam */
+    }
+
+    /* Bottom cards: width badi karo */
+    .bottom-cards {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: flex-start; /* left align */
+    }
+
+    .bottom-cards .service-card {
+        flex: 1 1 calc(33% - 15px); /* width badi, 2 cards per row */
+        max-width: calc(33% - 15px);
+        height: 280px; /* height maintain */
+        box-sizing: border-box;
+    }
+
+    .appointment-title {
+        font-size: 24px;
+    }
+
+    .appointment-description {
+        font-size: 14px;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+}
+
+/* Mobile Screens: 480px and below */
+@media (max-width: 480px) {
+    .top-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .appointment-header {
+        flex: 1 1 100%;
+        max-width: 100%;
+        text-align: center;
+        height: auto;
+        padding: 10px;
+    }
+
+    .top-cards,
+    .bottom-cards {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .top-cards .service-card,
+    .bottom-cards .service-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+        height: auto; /* auto height for mobile */
+    }
+
+    .appointment-title {
+        font-size: 20px;
+    }
+
+    .appointment-description {
+        font-size: 13px;
+    }
+
+    .service-title {
+        font-size: 16px;
+    }
+
+    .service-desc {
+        font-size: 13px;
+    }
+
+    .service-icon-wrapper {
+        width: 50px;
+        height: 50px;
+    }
+
+    .cta-btn {
+        padding: 12px 28px;
+        font-size: 14px;
+    }
+
+    .appointment-cta {
+        padding: 30px 15px;
+    }
+}

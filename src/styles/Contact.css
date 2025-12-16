@@ -1,0 +1,252 @@
+/* Contact Section */
+
+
+.contact-section {
+    padding: 60px 8%;
+    background: linear-gradient(135deg, #f8fbff, #e6f0fa);
+    font-family: "Segoe UI", sans-serif;
+}
+
+.contact-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact-header h2 {
+    font-size: 2.5rem;
+    color: #b4c515d2;
+    margin-bottom: 10px;
+}
+
+.header-icon {
+    color: #398858;
+    margin-right: 8px;
+    font-size: 1.4rem;
+    vertical-align: middle;
+}
+
+.contact-header p {
+    color: #444;
+    font-size: 1.1rem;
+}
+
+/* Wrapper Layout */
+.contact-wrapper {
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* Contact Form Box */
+.contact-form-box {
+    flex: 1;
+    min-width: 320px;
+    background: rgba(255, 255, 255, 0.2);
+    /* transparent */
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    border-left: 6px solid #398858;
+
+    /* Glass effect */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.contact-form-box h3 {
+    margin-bottom: 20px;
+    color: #398858;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.form-group .icon {
+    margin-right: 10px;
+    color: #398858;
+    font-size: 18px;
+}
+
+.form-group input,
+.form-group textarea {
+    border: none;
+    outline: none;
+    flex: 1;
+    background: transparent;
+    font-size: 1rem;
+}
+
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #398858;
+    box-shadow: 0 0 8px rgba(0, 119, 182, 0.2);
+}
+
+.submit-btn {
+    background: #398858;
+    color: #fff;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+    width: 50%;
+    margin: 0 auto;
+    /* 👈 yeh center karega */
+    display: block;
+    /* 👈 block banaya */
+    text-align: center;
+}
+
+.submit-btn:hover {
+    background: #4f8d3cb6;
+}
+
+/* Info Box */
+.contact-info-box {
+    flex: 1;
+    min-width: 300px;
+    background: rgba(255, 255, 255, 0.2);
+    /* transparent */
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    border-left: 6px solid #398858;
+
+    /* Glass effect */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.contact-info-box h3 {
+    color: #398858;
+    margin-bottom: 15px;
+}
+
+.textarea-box {
+    align-items: flex-start;
+}
+
+.contact-info-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-info-box li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    color: #333;
+}
+
+.contact-info-box strong {
+    color: #398858;
+}
+
+.contact-info-box .info-icon {
+    color: #398858;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+/* Map */
+.map-container {
+    margin-top: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 78, 146, 0.2);
+}
+
+/* Responsive */
+/* Responsive Design */
+
+/* Tablet - Medium Screens */
+@media (max-width: 1024px) {
+    .contact-section {
+        padding: 40px 5%;
+    }
+
+    .contact-header h2 {
+        font-size: 2rem;
+    }
+
+    .contact-header p {
+        font-size: 1rem;
+    }
+
+    .contact-wrapper {
+        gap: 25px;
+    }
+
+    .contact-form-box,
+    .contact-info-box {
+        padding: 25px;
+    }
+}
+
+/* Mobile - Small Screens */
+@media (max-width: 768px) {
+    .contact-section {
+        padding: 30px 4%;
+    }
+
+    .contact-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .contact-header p {
+        font-size: 0.95rem;
+    }
+
+    .contact-form-box,
+    .contact-info-box {
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    .form-group {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        width: 100%;
+    }
+
+    .submit-btn {
+        width: 100%;
+        /* Mobile pe button full width */
+    }
+}
+
+/* Extra Small - Very Small Screens */
+@media (max-width: 480px) {
+    .contact-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .contact-header p {
+        font-size: 0.9rem;
+    }
+
+    .form-group {
+        padding: 8px;
+    }
+
+    .form-group .icon {
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+}

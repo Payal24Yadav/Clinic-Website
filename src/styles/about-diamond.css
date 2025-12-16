@@ -1,0 +1,268 @@
+.gp-about-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 10%;
+    gap: 50px;
+}
+
+/* LEFT SIDE */
+.gp-about-left {
+    flex: 1;
+}
+
+.gp-about-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.gp-about-title span {
+    color: #ffb84d;
+}
+
+.gp-about-subtext {
+    font-size: 16px;
+    color: #fbfd81fa;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.gp-about-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px 0;
+}
+
+.gp-about-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #cbd5e1;
+}
+
+.gp-icon {
+    color: #ffb84d;
+    font-size: 18px;
+}
+
+.gp-about-btn {
+    background: #ffb84d;
+    color: #0a1a2f;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gp-about-btn:hover {
+    background: #0d47a1;
+}
+
+/* RIGHT SIDE IMAGE */
+.gp-about-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Diamond border (outer) */
+.gp-diamond-border {
+    width: 420px;
+    height: 420px;
+    border: 6px solid #ffb84d;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+/* Image inside diamond */
+.gp-image-wrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    clip-path: inherit;
+    /* same diamond shape */
+}
+
+/* Doctor Image */
+.gp-doctor-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Badge inside diamond */
+.gp-badge {
+    position: absolute;
+    bottom: 5%;
+    /* inside diamond */
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+    width: 60px;
+    height: 60px;
+    background: #ffb84d;
+    color: #0a1a2f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    font-size: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.gp-badge span {
+    transform: rotate(-45deg);
+    /* keep text upright */
+}
+
+/* ================= RESPONSIVE MEDIA QUERIES ================= */
+
+/* Tablet Screens (≤ 1024px) */
+@media (max-width: 1024px) {
+    .gp-about-container {
+        flex-direction: row; /* text left, image right same as desktop */
+        flex-wrap: wrap;     /* agar screen chhoti hui to niche wrap ho */
+        gap: 30px;
+        padding: 40px 8%;
+        align-items: flex-start; 
+        text-align: left;
+    }
+
+    .gp-about-left, 
+    .gp-about-right {
+        flex: 1 1 45%; /* dono side thoda chhota width le */
+        max-width: 45%;
+    }
+
+    .gp-about-title {
+        font-size: 28px;
+    }
+
+    .gp-about-subtext, 
+    .gp-about-list li {
+        font-size: 15px;
+    }
+
+    .gp-about-btn {
+        padding: 10px 20px;
+        font-size: 15px;
+    }
+
+    .gp-diamond-border {
+        width: 280px;
+        height: 280px;
+        border-width: 4px;
+    }
+
+    .gp-badge {
+        width: 50px;
+        height: 50px;
+        font-size: 9px;
+        bottom: 5%;
+    }
+}
+
+/* Tablet Screens: 768px and below */
+@media (max-width: 768px) {
+    .gp-about-container {
+        flex-direction: row; /* ek row hi rakho */
+        flex-wrap: nowrap;   /* wrap na ho */
+        gap: 20px;
+        padding: 20px 5%;
+        align-items: center; /* vertical align center */
+        justify-content: space-between;
+        text-align: left;
+    }
+
+    .gp-about-left, 
+    .gp-about-right {
+        flex: 0 0 48%; /* dono sides approx 48% width le */
+        max-width: 48%;
+    }
+
+    .gp-about-title {
+        font-size: 22px;
+    }
+
+    .gp-about-subtext, 
+    .gp-about-list li {
+        font-size: 13px;
+    }
+
+    .gp-about-btn {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+
+    .gp-diamond-border {
+        width: 180px;
+        height: 180px;
+        border-width: 3px;
+    }
+
+    .gp-badge {
+        width: 40px;
+        height: 40px;
+        font-size: 7px;
+        bottom: 5%;
+    }
+}
+
+
+/* Mobile Screens: 480px and below */
+@media (max-width: 480px) {
+    .gp-about-container {
+        flex-direction: row; /* row hi rakho */
+        flex-wrap: wrap;     /* wrap agar chhoti screen */
+        gap: 15px;
+        padding: 20px 5%;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .gp-about-left, 
+    .gp-about-right {
+        flex: 1 1 100%; /* full width for stacking nicely */
+        max-width: 100%;
+    }
+
+    .gp-about-title {
+        font-size: 20px;
+    }
+
+    .gp-about-subtext, 
+    .gp-about-list li {
+        font-size: 13px;
+    }
+
+    .gp-about-btn {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+
+    .gp-diamond-border {
+        width: 180px;
+        height: 180px;
+        border-width: 3px;
+    }
+
+    .gp-badge {
+        width: 40px;
+        height: 40px;
+        font-size: 7px;
+        bottom: 5%;
+    }
+}
